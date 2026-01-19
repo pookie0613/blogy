@@ -1,0 +1,8 @@
+/vendor/
+/node_modules/
+/public/assets/css/*.css
+/public/assets/css/*.map
+*.log
+.env
+.DS_Store
+

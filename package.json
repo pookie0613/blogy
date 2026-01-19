@@ -1,0 +1,13 @@
+{
+  "name": "blog-styles",
+  "version": "1.0.0",
+  "description": "SCSS compilation for blog",
+  "scripts": {
+    "sass": "sass --watch scss:public/assets/css",
+    "sass:build": "sass scss:public/assets/css"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}
+
